@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:01,200
+This caption flashes past far too quickly for anyone to read it
+
+2
+00:00:01,200 --> 00:00:03,400
+This one is fine.
+
+3
+00:00:03,400 --> 00:00:05,000
+இந்த வரி மெதுவாக படிக்கலாம்
